@@ -21,6 +21,10 @@ FluentCRM has built-in bounce handling for Amazon SES, Mailgun, SendGrid and oth
 - FluentCRM (free version is enough)
 - An Emailit account
 
+## Publisher and original source
+
+This fork is published and maintained by [Macbay Digital](https://macbay.digital). It is based on the original [Bounce Bridge for FluentCRM](https://forgejo.webactive.dev/webactive/bounce-bridge-for-fluentcrm) project by Web Active.
+
 ## Installation
 
 1. Download the latest zip from the [releases page](https://github.com/macbaydigital/bounce-bridge-for-fluentcrm/releases), or build it yourself (`bin/build-zip.sh`).

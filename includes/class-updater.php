@@ -232,7 +232,7 @@ class BBFC_Updater {
 			'name'          => 'Bounce Bridge for FluentCRM',
 			'slug'          => self::SLUG,
 			'version'       => $release ? $release['version'] : self::installed_version(),
-			'author'        => 'Web Active',
+			'author'        => 'Macbay Digital',
 			'homepage'      => self::REPO_URL,
 			'requires'      => '5.8',
 			'requires_php'  => '7.4',

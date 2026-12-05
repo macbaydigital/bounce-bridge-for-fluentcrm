@@ -3,11 +3,12 @@
  * Plugin Name:       Bounce Bridge for FluentCRM
  * Plugin URI:        https://github.com/macbaydigital/bounce-bridge-for-fluentcrm
  * Description:       Receives bounce and complaint webhooks from your email provider (Emailit today, others later) and updates the matching contact's status in FluentCRM. Events are filtered by sending domain, so several sites can share one provider account safely.
- * Version:           0.3.6
+ * Version:           0.3.7
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Requires Plugins:  fluent-crm
- * Author:            Web Active
+ * Author:            Macbay Digital
+ * Author URI:        https://macbay.digital
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       bounce-bridge-for-fluentcrm
@@ -19,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BBFC_VERSION', '0.3.6' );
+define( 'BBFC_VERSION', '0.3.7' );
 define( 'BBFC_FILE', __FILE__ );
 define( 'BBFC_DIR', plugin_dir_path( __FILE__ ) );
 

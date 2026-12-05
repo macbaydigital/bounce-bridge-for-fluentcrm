@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.7
+- Updated the publisher and maintainer information to Macbay Digital (`https://macbay.digital`).
+- Preserved attribution to the original Web Active project in the project documentation.
+
+
 ## 0.3.6
 - Migrated the automatic update source from Forgejo to GitHub Releases at `macbaydigital/bounce-bridge-for-fluentcrm`.
 

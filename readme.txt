@@ -1,11 +1,11 @@
 === Bounce Bridge for FluentCRM ===
-Contributors: webactive
+Contributors: macbaydigital
 Tags: fluentcrm, bounce, emailit, webhook, email
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: fluent-crm
-Stable tag: 0.3.6
+Stable tag: 0.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
