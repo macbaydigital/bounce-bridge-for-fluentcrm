@@ -1,0 +1,31 @@
+name: bbfc-test
+services:
+  db:
+    image: mariadb:10.11
+    environment: {MYSQL_ROOT_PASSWORD: root, MYSQL_DATABASE: wp, MYSQL_USER: wp, MYSQL_PASSWORD: wp}
+  wordpress:
+    image: wordpress:php8.3-apache
+    depends_on: [db]
+    ports: ["8089:80"]
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wp
+      WORDPRESS_DEBUG: "1"
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_DEBUG_LOG', true);
+        define('WP_DEBUG_DISPLAY', false);
+    volumes:
+      - wpdata:/var/www/html
+  cli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    depends_on: [wordpress]
+    volumes:
+      - wpdata:/var/www/html
+      - "../dist:/dist:ro"
+    environment: {WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp}
+    entrypoint: ["wp"]
+    command: ["--info"]
+volumes: {wpdata: {}}
